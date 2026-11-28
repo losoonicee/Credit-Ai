@@ -1,0 +1,10 @@
+.DS_Store
+*.xcarchive
+*.ipa
+*.p12
+*.mobileprovision
+.env*
+node_modules/
+data/
+DerivedData/
+ios/Nexus.xcodeproj/
